@@ -1,0 +1,9 @@
+# Fixed file: `grpc-requests/billing-service/create-billing-account.http`
+# (IntelliJ HTTP client: ensure a blank line between headers and JSON body)
+GRPC localhost:9001/BillingService/CreateBillingAccount
+
+{
+  "patientId": "12333",
+  "name": "John Doe",
+  "email": "abc.gad@com"
+}

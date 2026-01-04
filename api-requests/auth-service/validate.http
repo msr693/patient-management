@@ -1,0 +1,2 @@
+POST http://localhost:4004/auth/validate
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ0ZXN0dXNlckB0ZXN0LmNvbSIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc2NjUzNDI1MCwiZXhwIjoxNzY2NTcwMjUwfQ.GQX73mpUDFssllyG9kw0iC_JcsuPD12WfidXKRKaaKc

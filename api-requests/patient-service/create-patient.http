@@ -1,0 +1,11 @@
+POST http://localhost:4000/patients
+Content-Type: application/json
+
+
+{
+    "name":"Manual12 Name",
+    "email":"manual12.name@example.com",
+    "address":"123 Main St, Springfield",
+    "dateOfBirth":"2000-01-01",
+    "registeredDate":"2024-01-15"
+}

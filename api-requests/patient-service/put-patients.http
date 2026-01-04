@@ -1,0 +1,9 @@
+PUT http://localhost:4000/patients/0f2f27a6-abf1-418e-bd6d-6d8c606d4e0d
+Content-Type: application/json
+
+{
+    "name":"Manual Name updated",
+    "email":"manual.nameupdated@example.com",
+    "address":"123 Main St, Springfield",
+    "dateOfBirth":"2000-01-01"
+}
